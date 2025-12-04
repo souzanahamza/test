@@ -1,0 +1,9 @@
+streamlit
+pandas
+google-generativeai
+qdrant-client>=1.7.0
+sentence-transformers
+torch
+nest_asyncio
+pyngrok
+supabase
